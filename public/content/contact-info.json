@@ -32,9 +32,9 @@
   },
   "openingHours": {
     "weekdays": "Po - Pá: 7:00 - 16:00",
-    "saturday": "So: 08:00 - 11:00",
+    "saturday": "So: Zavřeno (v sobotu bude otevřeno opět od března)",
     "sunday": "Ne: zavřeno",
-    "notice": "26.10.2026 - 31.10.2026 - ZAVŘENO"
+    "notice": "18.12.2026 - 3.1.2026 - ZAVŘENO"
   },
-  "lastUpdated": "2026-10-22"
+  "lastUpdated": "2026-12-17"
 }
